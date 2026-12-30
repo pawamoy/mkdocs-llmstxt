@@ -1,0 +1,11 @@
+# mkdocs-llmstxt
+
+> MkDocs plugin to generate an /llms.txt file.
+
+## Usage
+
+- [Overview](<https://pawamoy.github.io/mkdocs-llmstxt/0.5.2/index.md>)
+
+## API
+
+- [API reference](<https://pawamoy.github.io/mkdocs-llmstxt/0.5.2/reference/api/index.md>)
