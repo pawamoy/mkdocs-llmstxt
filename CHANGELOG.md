@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
+## [0.5.2](https://github.com/pawamoy/mkdocs-llmstxt/releases/tag/0.5.2) - 2026-12-30
+
+<small>[Compare with 0.5.1](https://github.com/pawamoy/mkdocs-llmstxt/compare/0.5.1...0.5.2)</small>
+
+### Build
+
+- Increase minimum Python version to 3.11.5 to lock more recent dependency versions ([231389e](https://github.com/pawamoy/mkdocs-llmstxt/commit/231389ee72a09fb445e450487b4f1f2f76f90fec) by Timothée Mazzucotelli).
+
+### Dependencies
+
+- Replace mdformat-tables with mdformat-gfm ([ec909c3](https://github.com/pawamoy/mkdocs-llmstxt/commit/ec909c319bb8c8fbb3409e2c3ab6533bfa5f9685) by Timothée Mazzucotelli).
+
 ## [0.5.1](https://github.com/pawamoy/mkdocs-llmstxt/releases/tag/0.5.1) - 2026-10-06
 
 <small>[Compare with 0.5.0](https://github.com/pawamoy/mkdocs-llmstxt/compare/0.5.0...0.5.1)</small>
